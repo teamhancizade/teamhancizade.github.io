@@ -1,0 +1,335 @@
+<!doctype html>
+<html lang="tr">
+<head>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width,initial-scale=1">
+<title>Sükûn Sözleşmeleri</title>
+<link rel="stylesheet" href="https://fonts.googleapis.com/css2?family=Newsreader:ital,opsz,wght@0,6..72,400;0,6..72,500;0,6..72,600;1,6..72,500&family=Public+Sans:wght@400;500;600;700&display=swap">
+<style>
+  :root {
+    --cream: #f2eede;
+    --paper: #fbf9f2;
+    --ink: #2b2a24;
+    --muted: #726b5c;
+    --muted-2: #8f8877;
+    --teal: #3f6656;
+    --teal-soft: rgba(63, 102, 86, 0.14);
+    --gold: #93762f;
+    --gold-soft: rgba(147, 118, 47, 0.16);
+    --rule: rgba(43, 42, 36, 0.12);
+  }
+
+  :root:not([data-theme="light"]) {
+    @media (prefers-color-scheme: dark) {
+      --cream: #14201b;
+      --paper: #182821;
+      --ink: #eee8d8;
+      --muted: #b8ae98;
+      --muted-2: #948c78;
+      --teal: #8fbfab;
+      --teal-soft: rgba(143, 191, 171, 0.16);
+      --gold: #d9bd74;
+      --gold-soft: rgba(217, 189, 116, 0.16);
+      --rule: rgba(238, 232, 216, 0.14);
+    }
+  }
+
+  :root[data-theme="dark"] {
+    --cream: #14201b;
+    --paper: #182821;
+    --ink: #eee8d8;
+    --muted: #b8ae98;
+    --muted-2: #948c78;
+    --teal: #8fbfab;
+    --teal-soft: rgba(143, 191, 171, 0.16);
+    --gold: #d9bd74;
+    --gold-soft: rgba(217, 189, 116, 0.16);
+    --rule: rgba(238, 232, 216, 0.14);
+  }
+
+  * { box-sizing: border-box; }
+
+  body {
+    margin: 0;
+    background: var(--cream);
+    color: var(--ink);
+    font-family: "Public Sans", -apple-system, BlinkMacSystemFont, "Segoe UI", sans-serif;
+    font-size: 16px;
+    line-height: 1.65;
+    -webkit-font-smoothing: antialiased;
+  }
+
+  .page {
+    max-width: 700px;
+    margin: 0 auto;
+    padding: 72px 28px 96px;
+  }
+
+  .mark {
+    width: 34px;
+    height: 34px;
+    display: block;
+    margin: 0 auto 28px;
+    color: var(--gold);
+  }
+
+  header.top {
+    text-align: center;
+    margin-bottom: 64px;
+  }
+
+  .eyebrow {
+    font-family: "Public Sans", sans-serif;
+    font-weight: 600;
+    font-size: 12.5px;
+    letter-spacing: 0.14em;
+    text-transform: uppercase;
+    color: var(--teal);
+    margin: 0 0 14px;
+  }
+
+  h1 {
+    font-family: "Newsreader", Georgia, serif;
+    font-weight: 500;
+    font-size: clamp(2rem, 5vw, 2.6rem);
+    line-height: 1.15;
+    letter-spacing: -0.01em;
+    margin: 0 0 16px;
+    text-wrap: balance;
+    color: var(--ink);
+  }
+
+  .updated {
+    font-size: 14px;
+    color: var(--muted-2);
+    font-variant-numeric: tabular-nums;
+  }
+
+  nav.toc {
+    display: flex;
+    justify-content: center;
+    gap: 10px;
+    margin-top: 32px;
+    flex-wrap: wrap;
+  }
+
+  nav.toc a {
+    font-size: 13.5px;
+    font-weight: 600;
+    color: var(--teal);
+    text-decoration: none;
+    padding: 9px 18px;
+    border-radius: 999px;
+    background: var(--teal-soft);
+    transition: background 0.15s ease;
+  }
+
+  nav.toc a:hover,
+  nav.toc a:focus-visible {
+    background: var(--gold-soft);
+    color: var(--gold);
+    outline: none;
+  }
+
+  section.doc {
+    background: var(--paper);
+    border: 1px solid var(--rule);
+    border-radius: 20px;
+    padding: 44px clamp(24px, 5vw, 52px);
+    margin-bottom: 28px;
+    scroll-margin-top: 24px;
+  }
+
+  section.doc + section.doc {
+    margin-top: 28px;
+  }
+
+  .doc-eyebrow {
+    display: flex;
+    align-items: center;
+    gap: 10px;
+    margin-bottom: 6px;
+  }
+
+  .doc-eyebrow .num {
+    font-family: "Newsreader", serif;
+    font-style: italic;
+    font-weight: 500;
+    font-size: 15px;
+    color: var(--gold);
+  }
+
+  .doc-eyebrow .label {
+    font-size: 12px;
+    font-weight: 600;
+    letter-spacing: 0.12em;
+    text-transform: uppercase;
+    color: var(--muted-2);
+  }
+
+  h2 {
+    font-family: "Newsreader", Georgia, serif;
+    font-weight: 500;
+    font-size: 1.7rem;
+    margin: 2px 0 22px;
+    color: var(--ink);
+    text-wrap: balance;
+  }
+
+  h2 + p.lede {
+    margin-top: -10px;
+  }
+
+  p.lede {
+    color: var(--muted);
+    font-size: 15.5px;
+    max-width: 54ch;
+  }
+
+  .rule {
+    border: none;
+    border-top: 1px solid var(--rule);
+    margin: 26px 0;
+  }
+
+  ul.points {
+    list-style: none;
+    margin: 0 0 8px;
+    padding: 0;
+    display: flex;
+    flex-direction: column;
+    gap: 14px;
+  }
+
+  ul.points li {
+    position: relative;
+    padding-left: 26px;
+    max-width: 62ch;
+    color: var(--ink);
+  }
+
+  ul.points li::before {
+    content: "";
+    position: absolute;
+    left: 0;
+    top: 0.62em;
+    width: 7px;
+    height: 7px;
+    border-radius: 50%;
+    background: var(--teal);
+  }
+
+  ul.points strong {
+    font-weight: 600;
+  }
+
+  .contact {
+    margin-top: 30px;
+    padding-top: 22px;
+    border-top: 1px solid var(--rule);
+    font-size: 14.5px;
+    color: var(--muted);
+  }
+
+  .contact a {
+    color: var(--teal);
+    font-weight: 600;
+    text-decoration: none;
+  }
+
+  .contact a:hover,
+  .contact a:focus-visible {
+    text-decoration: underline;
+    outline: none;
+  }
+
+  footer.bottom {
+    text-align: center;
+    margin-top: 52px;
+    color: var(--muted-2);
+    font-size: 13px;
+  }
+
+  @media (max-width: 480px) {
+    .page { padding: 56px 18px 72px; }
+    section.doc { padding: 32px 22px; border-radius: 16px; }
+  }
+</style>
+</head>
+<body>
+<div class="page">
+  <header class="top">
+    <svg class="mark" viewBox="0 0 48 48" fill="none" xmlns="http://www.w3.org/2000/svg" aria-hidden="true">
+      <path d="M29 6C19.6 8.7 13 17.4 13 27.5 13 39.9 23.1 50 35.5 50c3.9 0 7.6-1 10.8-2.8C41.4 51.6 34 54 26 54 12.7 54 2 43.3 2 30S12.7 6 26 6c1 0 2 .1 3 .2z" fill="currentColor" transform="translate(-2 -8) scale(0.85)"/>
+    </svg>
+    <p class="eyebrow">Sükûn</p>
+    <h1>Gizlilik Sözleşmesi &amp; Kullanım Koşulları</h1>
+    <p class="updated">Son güncelleme: 25 Ağustos 2026</p>
+    <nav class="toc" aria-label="Bölümler">
+      <a href="#gizlilik">Gizlilik Sözleşmesi</a>
+      <a href="#kullanim">Kullanım Koşulları</a>
+      <a href="#destek">Destek</a>
+    </nav>
+  </header>
+
+  <section class="doc" id="gizlilik">
+    <div class="doc-eyebrow">
+      <span class="num">I.</span>
+      <span class="label">Veri &amp; Gizlilik</span>
+    </div>
+    <h2>Gizlilik Sözleşmesi</h2>
+    <p class="lede">Sükûn'un kendisi hiçbir kişisel veri toplamaz. Aşağıdaki maddeler bunun ve reklam gösterimi sırasında neler olduğunu açıklar.</p>
+    <hr class="rule" />
+    <ul class="points">
+      <li><strong>Sükûn veri toplamaz.</strong> Uygulamanın kendisi hiçbir kişisel veri toplamaz, saklamaz veya üçüncü taraflarla paylaşmaz.</li>
+      <li><strong>Her şey cihazınızda kalır.</strong> Eklediğiniz zikirler, sayaçlar, istatistikler ve tercihler yalnızca kendi cihazınızda saklanır; bizim sunucularımıza gönderilmez.</li>
+      <li><strong>Reklamlar Google AdMob ile gösterilir.</strong> AdMob, reklamları göstermek ve ölçmek için cihaz tanımlayıcısı ve genel kullanım verisi gibi bilgileri toplayabilir; bu veriler Google'ın gizlilik politikasına tabidir.</li>
+      <li><strong>İzlemeyi kontrol edebilirsiniz.</strong> İlk açılışta gösterilen İzleme (App Tracking Transparency) iznini istediğiniz zaman iOS Ayarlar &rsaquo; Gizlilik ve Güvenlik &rsaquo; İzleme menüsünden kapatabilirsiniz.</li>
+      <li><strong>İzin istenmez.</strong> Konum, kişi listesi, fotoğraf veya mikrofon gibi herhangi bir cihaz izni talep edilmez.</li>
+      <li><strong>Silme = tam silme.</strong> Uygulamayı cihazınızdan kaldırdığınızda uygulama içindeki tüm verileriniz kalıcı olarak silinir.</li>
+    </ul>
+    <div class="contact">
+      Sorularınız için: <a href="mailto:team.hancizade@gmail.com">team.hancizade@gmail.com</a>
+    </div>
+  </section>
+
+  <section class="doc" id="kullanim">
+    <div class="doc-eyebrow">
+      <span class="num">II.</span>
+      <span class="label">Şartlar</span>
+    </div>
+    <h2>Kullanım Koşulları</h2>
+    <p class="lede">Sükûn'u indirerek veya kullanarak aşağıdaki koşulları kabul etmiş olursunuz.</p>
+    <hr class="rule" />
+    <ul class="points">
+      <li><strong>Bir takip aracıdır.</strong> Sükûn, kişisel zikir pratiğinizi takip etmenize yardımcı bir araçtır; dini bir otorite veya danışmanlık hizmeti yerine geçmez.</li>
+      <li><strong>Olduğu gibi sunulur.</strong> Uygulama "olduğu gibi" sağlanır; kesintisiz veya hatasız çalışacağı garanti edilmez.</li>
+      <li><strong>Veri sorumluluğu size aittir.</strong> Tüm veriler cihazınızda yerel olarak tutulduğundan, yedekleme ve veri kaybı riski kullanıcının sorumluluğundadır.</li>
+      <li><strong>İçerik genel bilgi amaçlıdır.</strong> Uygulamadaki zikir metinleri ve kategoriler genel bilgi niteliğindedir; dini konularda kesin hüküm için yetkili kişilere danışmanız tavsiye edilir.</li>
+    </ul>
+    <div class="contact">
+      Sorularınız için: <a href="mailto:team.hancizade@gmail.com">team.hancizade@gmail.com</a>
+    </div>
+  </section>
+
+  <section class="doc" id="destek">
+    <div class="doc-eyebrow">
+      <span class="num">III.</span>
+      <span class="label">Yardım</span>
+    </div>
+    <h2>Destek</h2>
+    <p class="lede">Bir sorun mu yaşıyorsun, yoksa öneri veya sorunu mu iletmek istiyorsun? Bize aşağıdaki adresten ulaşabilirsin.</p>
+    <hr class="rule" />
+    <ul class="points">
+      <li><strong>E-posta ile yaz.</strong> Hata bildirimleri, öneriler ve genel sorular için doğrudan e-posta gönderebilirsin.</li>
+      <li><strong>Yanıt süresi.</strong> Mesajlarına genellikle birkaç iş günü içinde dönüş yaparız.</li>
+    </ul>
+    <div class="contact">
+      Destek için: <a href="mailto:team.hancizade@gmail.com">team.hancizade@gmail.com</a>
+    </div>
+  </section>
+
+  <footer class="bottom">Sükûn</footer>
+</div>
+</body>
+</html>
