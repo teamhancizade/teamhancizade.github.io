@@ -1,0 +1,132 @@
+{
+ "en": {
+  "PRIVACY": "Privacy settings",
+  "LANGUAGE": "LANGUAGE",
+  "SOUND_ON": "SOUND: ON",
+  "SOUND_OFF": "SOUND: OFF",
+  "TAGLINE": "Stuck? Shake it!"
+ },
+ "tr": {
+  "PRIVACY": "Gizlilik ayarları",
+  "LANGUAGE": "DİL",
+  "SOUND_ON": "SES: AÇIK",
+  "SOUND_OFF": "SES: KAPALI",
+  "TAGLINE": "Takıldın mı? Salla!"
+ },
+ "de": {
+  "PRIVACY": "Datenschutz",
+  "LANGUAGE": "SPRACHE",
+  "SOUND_ON": "TON: AN",
+  "SOUND_OFF": "TON: AUS",
+  "TAGLINE": "Festgefahren? Schüttel es!"
+ },
+ "fr": {
+  "PRIVACY": "Confidentialité",
+  "LANGUAGE": "LANGUE",
+  "SOUND_ON": "SON : OUI",
+  "SOUND_OFF": "SON : NON",
+  "TAGLINE": "Coincé ? Secoue !"
+ },
+ "es": {
+  "PRIVACY": "Privacidad",
+  "LANGUAGE": "IDIOMA",
+  "SOUND_ON": "SONIDO: SÍ",
+  "SOUND_OFF": "SONIDO: NO",
+  "TAGLINE": "¿Atascado? ¡Sacude!"
+ },
+ "pt": {
+  "PRIVACY": "Privacidade",
+  "LANGUAGE": "IDIOMA",
+  "SOUND_ON": "SOM: LIGADO",
+  "SOUND_OFF": "SOM: DESLIGADO",
+  "TAGLINE": "Travou? Sacode!"
+ },
+ "it": {
+  "PRIVACY": "Privacy",
+  "LANGUAGE": "LINGUA",
+  "SOUND_ON": "AUDIO: SÌ",
+  "SOUND_OFF": "AUDIO: NO",
+  "TAGLINE": "Bloccato? Scuoti!"
+ },
+ "ru": {
+  "PRIVACY": "Конфиденциальность",
+  "LANGUAGE": "ЯЗЫК",
+  "SOUND_ON": "ЗВУК: ВКЛ",
+  "SOUND_OFF": "ЗВУК: ВЫКЛ",
+  "TAGLINE": "Застрял? Встряхни!"
+ },
+ "ja": {
+  "PRIVACY": "プライバシー設定",
+  "LANGUAGE": "言語",
+  "SOUND_ON": "サウンド: オン",
+  "SOUND_OFF": "サウンド: オフ",
+  "TAGLINE": "行き詰まった？シェイクしよう！"
+ },
+ "ko": {
+  "PRIVACY": "개인정보 설정",
+  "LANGUAGE": "언어",
+  "SOUND_ON": "소리: 켬",
+  "SOUND_OFF": "소리: 끔",
+  "TAGLINE": "막혔어? 흔들어!"
+ },
+ "zh_CN": {
+  "PRIVACY": "隐私设置",
+  "LANGUAGE": "语言",
+  "SOUND_ON": "声音：开",
+  "SOUND_OFF": "声音：关",
+  "TAGLINE": "卡住了？摇一摇！"
+ },
+ "zh_TW": {
+  "PRIVACY": "隱私設定",
+  "LANGUAGE": "語言",
+  "SOUND_ON": "聲音：開",
+  "SOUND_OFF": "聲音：關",
+  "TAGLINE": "卡住了？搖一搖！"
+ },
+ "ar": {
+  "PRIVACY": "إعدادات الخصوصية",
+  "LANGUAGE": "اللغة",
+  "SOUND_ON": "الصوت: تشغيل",
+  "SOUND_OFF": "الصوت: إيقاف",
+  "TAGLINE": "علقت؟ هزّها!"
+ },
+ "id": {
+  "PRIVACY": "Pengaturan privasi",
+  "LANGUAGE": "BAHASA",
+  "SOUND_ON": "SUARA: NYALA",
+  "SOUND_OFF": "SUARA: MATI",
+  "TAGLINE": "Buntu? Goyangkan!"
+ },
+ "vi": {
+  "PRIVACY": "Cài đặt quyền riêng tư",
+  "LANGUAGE": "NGÔN NGỮ",
+  "SOUND_ON": "ÂM THANH: BẬT",
+  "SOUND_OFF": "ÂM THANH: TẮT",
+  "TAGLINE": "Bí rồi? Lắc đi!"
+ },
+ "th": {
+  "PRIVACY": "การตั้งค่าความเป็นส่วนตัว",
+  "LANGUAGE": "ภาษา",
+  "SOUND_ON": "เสียง: เปิด",
+  "SOUND_OFF": "เสียง: ปิด",
+  "TAGLINE": "ติดอยู่เหรอ? เขย่าเลย!"
+ },
+ "_names": {
+  "en": "English",
+  "tr": "Türkçe",
+  "de": "Deutsch",
+  "fr": "Français",
+  "es": "Español",
+  "pt": "Português",
+  "it": "Italiano",
+  "ru": "Русский",
+  "ja": "日本語",
+  "ko": "한국어",
+  "zh_CN": "简体中文",
+  "zh_TW": "繁體中文",
+  "ar": "العربية",
+  "id": "Bahasa Indonesia",
+  "vi": "Tiếng Việt",
+  "th": "ไทย"
+ }
+}

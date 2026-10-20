@@ -1,0 +1,107 @@
+:root {
+  --bg: #f6f3fc;
+  --paper: #ffffff;
+  --ink: #1f1838;
+  --muted: #5e5679;
+  --line: #e4ddf3;
+  --accent: #6a3fd0;
+  --accent-ink: #ffffff;
+  --note: #f1ebff;
+  --b1: #8f78f2; --b2: #f5a742; --b3: #3fc6b2; --b4: #e8578f; --b5: #4f8df5;
+}
+@media (prefers-color-scheme: dark) {
+  :root:not([data-theme="light"]) {
+    --bg: #171226;
+    --paper: #211a36;
+    --ink: #eeeaf8;
+    --muted: #aea6c8;
+    --line: #362d52;
+    --accent: #b9a2ff;
+    --accent-ink: #1a1230;
+    --note: #2b2247;
+  }
+}
+:root[data-theme="dark"] {
+  --bg: #171226; --paper: #211a36; --ink: #eeeaf8; --muted: #aea6c8;
+  --line: #362d52; --accent: #b9a2ff; --accent-ink: #1a1230; --note: #2b2247;
+}
+
+* { box-sizing: border-box; }
+html { -webkit-text-size-adjust: 100%; }
+body {
+  margin: 0;
+  background: var(--bg);
+  color: var(--ink);
+  font: 17px/1.6 "Nunito", -apple-system, BlinkMacSystemFont, "Segoe UI", Roboto, sans-serif;
+}
+a { color: var(--accent); text-underline-offset: 2px; }
+.wrap { max-width: 760px; margin: 0 auto; padding: 0 16px; }
+
+header.top {
+  background: linear-gradient(160deg, #3a2470, #23164a);
+  color: #fff;
+  padding: 28px 0 22px;
+}
+header.top .wrap { display: flex; align-items: center; gap: 16px; }
+header.top img { width: 64px; height: 64px; border-radius: 15px; flex: none; }
+header.top .brand { font-weight: 900; font-size: 28px; letter-spacing: .02em; line-height: 1.1; }
+header.top .brand small { display: block; font-size: 15px; font-weight: 600; opacity: .8; letter-spacing: 0; }
+header.top a { color: inherit; text-decoration: none; }
+.blocks { display: flex; gap: 6px; margin-top: 18px; }
+.blocks i { width: 18px; height: 18px; border-radius: 5px; display: block; }
+.blocks i:nth-child(5n+1) { background: var(--b1); }
+.blocks i:nth-child(5n+2) { background: var(--b2); }
+.blocks i:nth-child(5n+3) { background: var(--b3); }
+.blocks i:nth-child(5n+4) { background: var(--b4); }
+.blocks i:nth-child(5n+5) { background: var(--b5); }
+
+.langbar { display: flex; gap: 8px; justify-content: flex-end; padding: 14px 0 0; }
+.langbar label { display: inline-flex; align-items: center; gap: 6px; }
+.langbar select {
+  font: inherit; font-size: 15px; font-weight: 800;
+  border: 1px solid var(--line); background: var(--paper); color: var(--ink);
+  padding: 5px 12px; border-radius: 999px; cursor: pointer; max-width: 70vw;
+}
+.nojs .langbar { display: none; }
+
+main { padding: 8px 0 40px; }
+.doc {
+  background: var(--paper);
+  border: 1px solid var(--line);
+  border-radius: 18px;
+  padding: 24px 22px;
+  margin: 14px 0 24px;
+}
+.doc + .doc { margin-top: 0; }
+h1 { font-size: 30px; line-height: 1.2; margin: 0 0 4px; font-weight: 900; }
+h2 { font-size: 20px; margin: 30px 0 6px; font-weight: 800; }
+.date { color: var(--muted); font-size: 15px; margin: 0 0 18px; }
+.summary { background: var(--note); border-radius: 14px; padding: 14px 18px; margin: 18px 0; }
+.summary strong { display: block; margin-bottom: 4px; }
+.summary ul { margin: 0; padding-left: 0; padding-inline-start: 20px; }
+ul { padding-left: 0; padding-inline-start: 22px; }
+li { margin: 4px 0; }
+.path { font-weight: 700; }
+.mail { font-weight: 800; font-size: 19px; word-break: break-all; }
+.cards { display: grid; gap: 12px; margin: 18px 0; }
+.cards a {
+  display: block; text-decoration: none; color: var(--ink);
+  border: 1px solid var(--line); border-radius: 14px; padding: 14px 18px; background: var(--note);
+}
+.cards a b { color: var(--accent); }
+details { border-top: 1px solid var(--line); padding: 10px 0; }
+details:last-of-type { border-bottom: 1px solid var(--line); }
+summary { font-weight: 800; cursor: pointer; padding: 4px 0; }
+details p { margin: 6px 0 4px; }
+footer { color: var(--muted); font-size: 14px; padding: 0 0 36px; }
+footer p { margin: 0 0 8px; }
+footer a { color: inherit; }
+
+
+@media (max-width: 480px) {
+  body { font-size: 16px; }
+  h1 { font-size: 25px; }
+  .doc { padding: 20px 16px; border-radius: 14px; }
+  header.top img { width: 52px; height: 52px; border-radius: 12px; }
+  header.top .brand { font-size: 24px; }
+}
