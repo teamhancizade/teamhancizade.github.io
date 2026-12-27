@@ -17,6 +17,11 @@ import texts_tr_en
 import texts_eu
 import texts_asia
 import texts_rest
+import texts_noads
+
+# Gravo 1.0 has no ads, so the pages describe an ad-free game
+# (texts_noads.py). Set True for the version that brings ads back.
+ADS = False
 
 HERE = os.path.dirname(os.path.abspath(__file__))
 OUT = os.path.join(HERE, "..", "gravo")
@@ -30,6 +35,8 @@ T = {}
 for mod in (texts_tr_en, texts_eu, texts_asia, texts_rest):
     T.update(mod.TEXTS)
 assert sorted(T) == sorted(ORDER), sorted(set(ORDER) ^ set(T))
+if not ADS:
+    texts_noads.apply(T)
 GAME = json.load(open(os.path.join(HERE, "game_labels.json"), encoding="utf-8"))
 
 
