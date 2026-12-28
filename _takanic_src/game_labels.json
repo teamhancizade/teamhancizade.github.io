@@ -1,6 +1,6 @@
 {
  "en": {
-  "PRIVACY": "PRIVACY",
+  "AD_CHOICES": "AD CHOICES",
   "SETTINGS": "SETTINGS",
   "LANGUAGE": "LANGUAGE",
   "SOUND_ON": "SOUND: ON",
@@ -12,7 +12,7 @@
   "UP_SHIELD": "SHIELD"
  },
  "tr": {
-  "PRIVACY": "GİZLİLİK",
+  "AD_CHOICES": "REKLAM TERCİHLERİ",
   "SETTINGS": "AYARLAR",
   "LANGUAGE": "DİL",
   "SOUND_ON": "SES: AÇIK",
@@ -24,7 +24,7 @@
   "UP_SHIELD": "KALKAN"
  },
  "de": {
-  "PRIVACY": "DATENSCHUTZ",
+  "AD_CHOICES": "WERBEEINSTELLUNGEN",
   "SETTINGS": "EINSTELLUNGEN",
   "LANGUAGE": "SPRACHE",
   "SOUND_ON": "TON: AN",
@@ -36,7 +36,7 @@
   "UP_SHIELD": "SCHILD"
  },
  "fr": {
-  "PRIVACY": "CONFIDENTIALITÉ",
+  "AD_CHOICES": "CHOIX PUBLICITAIRES",
   "SETTINGS": "RÉGLAGES",
   "LANGUAGE": "LANGUE",
   "SOUND_ON": "SON : OUI",
@@ -48,7 +48,7 @@
   "UP_SHIELD": "BOUCLIER"
  },
  "es": {
-  "PRIVACY": "PRIVACIDAD",
+  "AD_CHOICES": "OPCIONES DE ANUNCIOS",
   "SETTINGS": "AJUSTES",
   "LANGUAGE": "IDIOMA",
   "SOUND_ON": "SONIDO: SÍ",
@@ -60,7 +60,7 @@
   "UP_SHIELD": "ESCUDO"
  },
  "pt": {
-  "PRIVACY": "PRIVACIDADE",
+  "AD_CHOICES": "OPÇÕES DE ANÚNCIOS",
   "SETTINGS": "AJUSTES",
   "LANGUAGE": "IDIOMA",
   "SOUND_ON": "SOM: LIGADO",
@@ -72,7 +72,7 @@
   "UP_SHIELD": "ESCUDO"
  },
  "it": {
-  "PRIVACY": "PRIVACY",
+  "AD_CHOICES": "PREFERENZE ANNUNCI",
   "SETTINGS": "IMPOSTAZIONI",
   "LANGUAGE": "LINGUA",
   "SOUND_ON": "AUDIO: SÌ",
@@ -84,7 +84,7 @@
   "UP_SHIELD": "SCUDO"
  },
  "ru": {
-  "PRIVACY": "КОНФИДЕНЦИАЛЬНОСТЬ",
+  "AD_CHOICES": "НАСТРОЙКИ РЕКЛАМЫ",
   "SETTINGS": "НАСТРОЙКИ",
   "LANGUAGE": "ЯЗЫК",
   "SOUND_ON": "ЗВУК: ВКЛ",
@@ -96,7 +96,7 @@
   "UP_SHIELD": "ЩИТ"
  },
  "ja": {
-  "PRIVACY": "プライバシー設定",
+  "AD_CHOICES": "広告の設定",
   "SETTINGS": "設定",
   "LANGUAGE": "言語",
   "SOUND_ON": "サウンド: オン",
@@ -108,7 +108,7 @@
   "UP_SHIELD": "シールド"
  },
  "ko": {
-  "PRIVACY": "개인정보 설정",
+  "AD_CHOICES": "광고 설정",
   "SETTINGS": "설정",
   "LANGUAGE": "언어",
   "SOUND_ON": "소리: 켜짐",
@@ -120,7 +120,7 @@
   "UP_SHIELD": "방패"
  },
  "zh_CN": {
-  "PRIVACY": "隐私设置",
+  "AD_CHOICES": "广告设置",
   "SETTINGS": "设置",
   "LANGUAGE": "语言",
   "SOUND_ON": "声音：开",
@@ -132,7 +132,7 @@
   "UP_SHIELD": "护盾"
  },
  "zh_TW": {
-  "PRIVACY": "隱私設定",
+  "AD_CHOICES": "廣告設定",
   "SETTINGS": "設定",
   "LANGUAGE": "語言",
   "SOUND_ON": "聲音：開",
@@ -144,7 +144,7 @@
   "UP_SHIELD": "護盾"
  },
  "ar": {
-  "PRIVACY": "الخصوصية",
+  "AD_CHOICES": "خيارات الإعلانات",
   "SETTINGS": "الإعدادات",
   "LANGUAGE": "اللغة",
   "SOUND_ON": "الصوت: تشغيل",
@@ -156,7 +156,7 @@
   "UP_SHIELD": "الدرع"
  },
  "id": {
-  "PRIVACY": "PRIVASI",
+  "AD_CHOICES": "PILIHAN IKLAN",
   "SETTINGS": "PENGATURAN",
   "LANGUAGE": "BAHASA",
   "SOUND_ON": "SUARA: NYALA",
@@ -168,7 +168,7 @@
   "UP_SHIELD": "PERISAI"
  },
  "vi": {
-  "PRIVACY": "QUYỀN RIÊNG TƯ",
+  "AD_CHOICES": "TÙY CHỌN QUẢNG CÁO",
   "SETTINGS": "CÀI ĐẶT",
   "LANGUAGE": "NGÔN NGỮ",
   "SOUND_ON": "ÂM THANH: BẬT",
@@ -180,7 +180,7 @@
   "UP_SHIELD": "KHIÊN"
  },
  "th": {
-  "PRIVACY": "ความเป็นส่วนตัว",
+  "AD_CHOICES": "ตัวเลือกโฆษณา",
   "SETTINGS": "ตั้งค่า",
   "LANGUAGE": "ภาษา",
   "SOUND_ON": "เสียง: เปิด",

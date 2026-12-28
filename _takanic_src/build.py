@@ -20,10 +20,11 @@ import texts_eu
 import texts_asia
 import texts_rest
 import texts_noads
+import texts_rewarded
 
-# Takanic 1.0 has no ads, so the pages describe an ad-free game
-# (texts_noads.py). Set True for the version that brings ads back.
-ADS = False
+# Takanic 1.1 has one optional rewarded ad (texts_rewarded.py). False builds the
+# pages of the ad-free 1.0 (texts_noads.py).
+ADS = True
 
 HERE = os.path.dirname(os.path.abspath(__file__))
 OUT = os.path.join(HERE, "..", "takanic")
@@ -39,8 +40,7 @@ T = {}
 for mod in (texts_tr_en, texts_eu, texts_asia, texts_rest):
     T.update(mod.TEXTS)
 assert sorted(T) == sorted(ORDER), sorted(set(ORDER) ^ set(T))
-if not ADS:
-    texts_noads.apply(T)
+(texts_rewarded if ADS else texts_noads).apply(T)
 GAME = json.load(open(os.path.join(HERE, "game_labels.json"), encoding="utf-8"))
 
 WAVE = ('<svg class="wave" viewBox="0 0 1200 40" preserveAspectRatio="none" aria-hidden="true">'
@@ -75,7 +75,7 @@ def fill(text, lang, page):
         "{PS}": '<a href="https://policies.google.com/technologies/partner-sites?hl=%s">policies.google.com/technologies/partner-sites</a>' % hl,
         "{MAC}": '<a href="https://myadcenter.google.com/?hl=%s">myadcenter.google.com</a>' % hl,
         "{PATH}": '<span class="path">%s</span>' % t["path"],
-        "{PBTN}": label("PRIVACY"),
+        "{PBTN}": label("AD_CHOICES"),
         "{SETBTN}": label("SETTINGS"),
         "{LANGBTN}": label("LANGUAGE"),
         "{SON}": label("SOUND_ON"),
